@@ -1,6 +1,6 @@
 const CATEGORIES = [
   { id: "ten-promised", name: "العشرة المبشرون بالجنة" },
-  { id: "prophet-children", name: "أبناء الرسول ﷺ" },
+  { id: "prophet-children", name: "أبناء الرسول ﷺ (الذكور فقط)" },
   { id: "first-muslims", name: "أوائل من دخلوا الإسلام" },
   { id: "longest-surahs", name: "أطول سور القرآن" }
 ];
@@ -9,66 +9,52 @@ const DEMO_QUESTIONS = [
   {
     id: "rank-ten-promised",
     category: "ten-promised",
-    question: "رتّب العشرة المبشّرين بالجنة بحسب ترتيب أسمائهم في الحديث",
+    question: "اذكر أول خمسة أسماء وردت في حديث العشرة المبشّرين بالجنة بالترتيب",
     answers: [
       {text:"أبو بكر الصديق",points:30,aliases:["أبو بكر","ابو بكر"]},
-      {text:"عمر بن الخطاب",points:28,aliases:["عمر"]},
-      {text:"عثمان بن عفان",points:26,aliases:["عثمان"]},
-      {text:"علي بن أبي طالب",points:24,aliases:["علي","علي بن ابي طالب"]},
-      {text:"طلحة بن عبيد الله",points:22,aliases:["طلحة"]},
-      {text:"الزبير بن العوام",points:20,aliases:["الزبير"]},
-      {text:"عبد الرحمن بن عوف",points:18,aliases:["عبدالرحمن بن عوف"]},
-      {text:"سعد بن أبي وقاص",points:16,aliases:["سعد","سعد بن ابي وقاص"]},
-      {text:"سعيد بن زيد",points:14,aliases:["سعيد"]},
-      {text:"أبو عبيدة بن الجراح",points:12,aliases:["أبو عبيدة","ابو عبيدة"]}
+      {text:"عمر بن الخطاب",points:25,aliases:["عمر"]},
+      {text:"عثمان بن عفان",points:20,aliases:["عثمان"]},
+      {text:"علي بن أبي طالب",points:15,aliases:["علي","علي بن ابي طالب"]},
+      {text:"طلحة بن عبيد الله",points:10,aliases:["طلحة"]}
     ],
-    source:"حديث عبد الرحمن بن عوف في سنن الترمذي (3747). هذا ترتيب ورود الأسماء في الحديث، وليس ترتيبًا تفاضليًا بين الصحابة."
+    source:"حديث عبد الرحمن بن عوف في سنن الترمذي (3747). هذا ترتيب ورود أول خمسة أسماء في الحديث، وليس ترتيبًا تفاضليًا بين الصحابة."
   },
   {
     id: "rank-prophet-children",
     category: "prophet-children",
-    question: "رتّب أبناء النبي ﷺ بحسب ترتيب الولادة على القول المعتمد في مصدر المسابقة",
+    question: "رتّب أبناء النبي ﷺ الذكور بحسب ترتيب المولد",
     answers: [
-      {text:"القاسم",points:40,aliases:["القاسم بن رسول الله"]},
-      {text:"زينب",points:35,aliases:["زينب بنت رسول الله"]},
-      {text:"رقية",points:30,aliases:["رقية بنت رسول الله"]},
-      {text:"فاطمة",points:25,aliases:["فاطمة الزهراء"]},
-      {text:"أم كلثوم",points:20,aliases:["ام كلثوم"]},
-      {text:"عبد الله",points:15,aliases:["عبدالله","عبد الله الطيب","الطيب والطاهر"]},
-      {text:"إبراهيم",points:10,aliases:["ابراهيم","إبراهيم ابن النبي"]}
+      {text:"القاسم",points:50,aliases:["القاسم بن رسول الله"]},
+      {text:"عبد الله",points:30,aliases:["عبدالله","الطيب","الطاهر","الطيب والطاهر"]},
+      {text:"إبراهيم",points:20,aliases:["ابراهيم","إبراهيم ابن النبي"]}
     ],
-    source:"السيرة النبوية، كتاب السيرة الذاتية الصادر عن الأزهر. ترتيب المولد فيه: القاسم، زينب، رقية، فاطمة، أم كلثوم، عبد الله، إبراهيم. يوجد خلاف في ترتيب بعض البنات بين كتب السيرة."
+    source:"أبناء النبي ﷺ الذكور ثلاثة: القاسم وعبد الله وإبراهيم. يُذكر عبد الله أيضًا بلقبي الطيب والطاهر، وهما لقبان له لا ابنان منفصلان."
   },
   {
     id: "rank-first-muslims",
     category: "first-muslims",
     question: "اذكر أوائل من دخلوا الإسلام وفق ترتيب ابن إسحاق",
     answers: [
-      {text:"خديجة بنت خويلد",points:60,aliases:["خديجة","أم المؤمنين خديجة"]},
-      {text:"علي بن أبي طالب",points:50,aliases:["علي","علي بن ابي طالب"]},
-      {text:"زيد بن حارثة",points:40,aliases:["زيد"]},
-      {text:"أبو بكر الصديق",points:30,aliases:["أبو بكر","ابو بكر"]},
-      {text:"عثمان بن عفان",points:20,aliases:["عثمان"]}
+      {text:"خديجة بنت خويلد",points:30,aliases:["خديجة","أم المؤمنين خديجة"]},
+      {text:"علي بن أبي طالب",points:25,aliases:["علي","علي بن ابي طالب"]},
+      {text:"زيد بن حارثة",points:20,aliases:["زيد"]},
+      {text:"أبو بكر الصديق",points:15,aliases:["أبو بكر","ابو بكر"]},
+      {text:"عثمان بن عفان",points:10,aliases:["عثمان"]}
     ],
-    source:"ترتيب ابن إسحاق كما نقله أهل العلم: خديجة، ثم علي، ثم زيد، ثم أبو بكر؛ ثم يذكر من أسلم بدعوة أبي بكر عثمان والزبير وعبد الرحمن بن عوف وسعد بن أبي وقاص وطلحة. تحديد «الخامس» هنا وفق ترتيب الرواية، وليس محل اتفاق على ترتيب زمني قطعي."
+    source:"ترتيب ابن إسحاق كما نقله أهل العلم. ترتيب أوائل الداخلين في الإسلام قد يختلف بحسب الفئة والرواية، لذلك نُسب هذا الترتيب صراحةً إلى ابن إسحاق."
   },
   {
     id: "rank-longest-surahs",
     category: "longest-surahs",
-    question: "رتّب أطول عشر سور في القرآن الكريم من حيث عدد الآيات",
+    question: "رتّب أطول خمس سور في القرآن الكريم من حيث عدد الآيات",
     answers: [
       {text:"سورة البقرة — 286 آية",points:30,aliases:["البقرة","سورة البقرة"]},
-      {text:"سورة الشعراء — 227 آية",points:28,aliases:["الشعراء","سورة الشعراء"]},
-      {text:"سورة الأعراف — 206 آيات",points:26,aliases:["الأعراف","الاعراف"]},
-      {text:"سورة آل عمران — 200 آية",points:24,aliases:["آل عمران","ال عمران"]},
-      {text:"سورة الصافات — 182 آية",points:22,aliases:["الصافات"]},
-      {text:"سورة النساء — 176 آية",points:20,aliases:["النساء"]},
-      {text:"سورة الأنعام — 165 آية",points:18,aliases:["الأنعام","الانعام"]},
-      {text:"سورة طه — 135 آية",points:16,aliases:["طه"]},
-      {text:"سورة التوبة — 129 آية",points:14,aliases:["التوبة","براءة"]},
-      {text:"سورة النحل — 128 آية",points:12,aliases:["النحل"]}
+      {text:"سورة الشعراء — 227 آية",points:25,aliases:["الشعراء","سورة الشعراء"]},
+      {text:"سورة الأعراف — 206 آيات",points:20,aliases:["الأعراف","الاعراف"]},
+      {text:"سورة آل عمران — 200 آية",points:15,aliases:["آل عمران","ال عمران"]},
+      {text:"سورة الصافات — 182 آية",points:10,aliases:["الصافات"]}
     ],
-    source:"ترتيب السور تنازليًا بحسب عدد الآيات في إحصاءات مصحف المدينة برواية حفص."
+    source:"ترتيب تنازلي بحسب عدد الآيات في مصحف المدينة برواية حفص."
   }
 ];
 
@@ -169,7 +155,7 @@ export class MatchRoom {
    case "resetStrikes":s.strikes=0;if(s.phase==="steal"){s.activeTeam=s.steal?.originalTeam||(s.steal?.team==="A"?"B":"A");s.phase="playing";s.steal={team:null,originalTeam:null,attempted:false,success:null,answer:null};}this.logEvent("تصفير الأخطاء");break;
    case "triggerSteal":if(s.phase!=="playing"||s.strikes<s.maxStrikes)throw Error("تتاح السرقة بعد تسجيل ثلاثة أخطاء");{const originalTeam=s.activeTeam;const stealingTeam=originalTeam==="A"?"B":"A";s.phase="steal";s.steal={team:stealingTeam,originalTeam,attempted:false,success:null,answer:null};s.activeTeam=stealingTeam;this.logEvent("انتقال الدور للفريق المنافس",team(stealingTeam).name+" — محاولة أخيرة لسرقة بنك الجولة");}break;
    case "setTimerDuration":{const n=Number(a.duration);if(!Number.isInteger(n)||n<5||n>300)throw Error("مدة المؤقت من 5 إلى 300 ثانية");s.timer.duration=n;s.timer.remaining=n;s.timer.running=false;this.state.storage.deleteAlarm();this.logEvent("تغيير مدة المؤقت",n+" ثانية");break;}
-   case "addQuestion":{const category=s.categories.find(c=>c.id===a.category);const question=String(a.question||"").trim().slice(0,240);const answers=(a.answers||[]).map(x=>({text:String(x.text||"").trim().slice(0,100),points:Number(x.points),aliases:[]})).filter(x=>x.text&&Number.isInteger(x.points)&&x.points>0&&x.points<=10000);if(!category)throw Error("اختر تصنيفًا صحيحًا");if(question.length<8)throw Error("اكتب سؤالًا واضحًا");if(answers.length<1)throw Error("أضف إجابة واحدة على الأقل مع نقاطها");const totalPoints=answers.reduce((sum,x)=>sum+x.points,0);if(totalPoints<100||totalPoints>300)throw Error("إجمالي نقاط السؤال يجب أن يكون من 100 إلى 300 نقطة");if(answers.length>12)throw Error("الحد الأقصى 12 إجابة");const item={id:crypto.randomUUID(),category:a.category,question,answers,source:String(a.source||"").trim().slice(0,500),note:"أضافه الهوست؛ راجع صحة المحتوى ومصدره قبل استخدامه."};s.questions.push(item);this.logEvent("إضافة سؤال إلى بنك الأسئلة",question);break;}
+   case "addQuestion":{const category=s.categories.find(c=>c.id===a.category);const question=String(a.question||"").trim().slice(0,240);const answers=(a.answers||[]).map(x=>({text:String(x.text||"").trim().slice(0,100),points:Number(x.points),aliases:[]})).filter(x=>x.text&&Number.isInteger(x.points)&&x.points>0&&x.points<=10000);if(!category)throw Error("اختر تصنيفًا صحيحًا");if(question.length<8)throw Error("اكتب سؤالًا واضحًا");if(answers.length<1)throw Error("أضف إجابة واحدة على الأقل مع نقاطها");const totalPoints=answers.reduce((sum,x)=>sum+x.points,0);if(totalPoints<100||totalPoints>300)throw Error("إجمالي نقاط السؤال يجب أن يكون من 100 إلى 300 نقطة");if(answers.length>5)throw Error("الحد الأقصى 5 إجابات لكل سؤال");const item={id:crypto.randomUUID(),category:a.category,question,answers,source:String(a.source||"").trim().slice(0,500),note:"أضافه الهوست؛ راجع صحة المحتوى ومصدره قبل استخدامه."};s.questions.push(item);this.logEvent("إضافة سؤال إلى بنك الأسئلة",question);break;}
    case "startQuestion":{
     const found=s.questions.find(x=>x.id===a.questionId);if(!found)throw Error("السؤال غير موجود");
     s.currentQuestion=clone(found);s.revealed=[];s.strikes=0;s.bank=0;s.roundResult=null;s.steal={team:null,attempted:false,success:null,answer:null};s.activeTeam=null;s.phase="faceoff";s.status="playing";s.faceoff={firstBuzz:null,answers:{A:null,B:null},winner:null,choice:null};s.timer.remaining=s.timer.duration;s.timer.running=false;this.logEvent("بدء السؤال",found.question);break;
